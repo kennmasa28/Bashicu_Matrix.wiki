@@ -1,1 +1,4 @@
-# Welcome to the Bashicu_Matrix wiki!
+# GitHubのWiki試し書き
+
+Boost Noteの原稿をコピペするだけでGitHubのWikiでも問題なく表示できます。
+
